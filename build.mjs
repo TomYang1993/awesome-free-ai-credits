@@ -1,7 +1,8 @@
 // Rebuilds README.md from the live deal list on aifreecredits.online. Run every day by .github/workflows/update.yml.
 import {writeFileSync} from 'node:fs';
 const SITE='https://aifreecredits.online';
-const res=await fetch(SITE+'/catalog.json',{headers:{'User-Agent':'awesome-free-ai-credits list builder'}});
+// Same Worker on its workers.dev address: the domain's Bot Fight Mode blocks GitHub's servers (403). Links still use SITE.
+const res=await fetch('https://ai-credit-index.ycghost123.workers.dev/catalog.json',{headers:{'User-Agent':'awesome-free-ai-credits list builder'}});
 if(!res.ok)throw new Error('catalog.json returned '+res.status);
 const deals=await res.json();
 // An outage or a bad response must never wipe the list.
