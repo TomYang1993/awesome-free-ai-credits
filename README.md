@@ -2,19 +2,19 @@
 
 Free AI credits, free tiers, startup programs, student offers and research grants: **122 offers from 84 companies**. Each links to its page on [aifreecredits.online](https://aifreecredits.online/) with what you get, the terms and the official link to claim it.
 
-Updated automatically every day from the live list. Last checked 2026-12-12.
+Updated automatically every day from the live list. Last checked 2026-12-13.
 
 ## Contents
 
-- [Free tiers](#free-tiers) (46)
-- [Startup programs](#startup-programs) (20)
-- [Student offers](#student-offers) (5)
+- [Free tiers](#free-tiers) (45)
+- [Startup programs](#startup-programs) (19)
+- [Student offers](#student-offers) (6)
 - [Open source](#open-source) (5)
 - [Research grants](#research-grants) (5)
 - [Earn credits](#earn-credits) (3)
 - [Welcome credits](#welcome-credits) (26)
 - [Limited drops](#limited-drops) (7)
-- [Community grants](#community-grants) (5)
+- [Community grants](#community-grants) (6)
 
 ## Free tiers
 
@@ -24,12 +24,11 @@ Updated automatically every day from the live list. Last checked 2026-12-12.
 - [Bolt · Free app builder](https://aifreecredits.online/programs/bolt/) — 1M tokens (monthly).
 - [Byta AI · Free tier](https://aifreecredits.online/programs/byta-ai-free-tier/) — 130 credits/week.
 - [Cartesia · Free speech models](https://aifreecredits.online/programs/cartesia/) — 20,000 credits (monthly).
-- [Cloudflare · Workers AI](https://aifreecredits.online/programs/workers-ai/) — 10,000 neurons (daily).
+- [Cloudflare · Free developer plan](https://aifreecredits.online/programs/workers-ai/) — 10,000 Workers AI neurons (daily).
 - [Cohere · Trial API keys](https://aifreecredits.online/programs/cohere/) — Rate-limited API (evaluation).
 - [Context.dev · Free tier](https://aifreecredits.online/programs/context-dev-free-tier/) — 1,000 credits/month.
 - [DeepSeek · app](https://aifreecredits.online/programs/deepseek/) — Free chat (consumer app).
 - [ElevenLabs · Free creative tools](https://aifreecredits.online/programs/eleven/) — 10,000 credits (monthly).
-- [Episode · FREE AI platform for marketers](https://aifreecredits.online/programs/ishuverse0-free-ai-platform-for-marketers-free-plan-2-500-on/) — 2,500 one-time credits and unlimited pages.
 - [Exa · Search API Starter](https://aifreecredits.online/programs/exa/) — $10 (monthly).
 - [Firecrawl · Free web data API](https://aifreecredits.online/programs/firecrawl/) — 1,000 credits (monthly).
 - [FreeMilk · Free plan](https://aifreecredits.online/programs/freemilk-free-plan/) — Free daily allowance on Opus 5.5, DeepSeek V4.1 Flash and more (refills daily).
@@ -39,7 +38,7 @@ Updated automatically every day from the live list. Last checked 2026-12-12.
 - [Google · Gemini Developer API](https://aifreecredits.online/programs/gemini/) — Model-dependent (API quota).
 - [Groq · Free inference tier](https://aifreecredits.online/programs/groq/) — Model-dependent (API quota).
 - [InstaBox · Free cloud sandbox](https://aifreecredits.online/programs/instabox/) — 1 machine (4 vCPU / 8 GiB) (ongoing).
-- [Kiro · 50 free credits every month from aws? kiro is their agentic…](https://aifreecredits.online/programs/kiro-50-free-credits-every-month-from-aws-kiro-is-their-agen/) — 50 free credits every month (one-time).
+- [Kiro · Free plan](https://aifreecredits.online/programs/kiro-50-free-credits-every-month-from-aws-kiro-is-their-agen/) — 50 credits (monthly).
 - [Krea · Free creative compute](https://aifreecredits.online/programs/krea/) — 100 units (daily).
 - [Leonardo.Ai · Free image generation](https://aifreecredits.online/programs/leo/) — 150 Fast Tokens (daily).
 - [Lovable · Free build credits](https://aifreecredits.online/programs/lovable/) — Build credits (daily).
@@ -63,7 +62,7 @@ Updated automatically every day from the live list. Last checked 2026-12-12.
 - [Sandbase · Free plan](https://aifreecredits.online/programs/sandbase-free-plan/) — 100 free API calls per day, no card (data APIs only) (daily).
 - [Suno · Basic plan](https://aifreecredits.online/programs/suno/) — 50 credits (daily).
 - [Tavily · Researcher API](https://aifreecredits.online/programs/tavily/) — 1,000 credits (monthly).
-- [Unnamed AI image/video generator · Free plan](https://aifreecredits.online/programs/unnamed-ai-image-video-generator-free-plan/) — permanent free plan, no card, 'unlimited' claimed.
+- [ZSky AI · Free plan](https://aifreecredits.online/programs/unnamed-ai-image-video-generator-free-plan/) — Unlimited images and 1080p video.
 
 ## Startup programs
 
@@ -84,13 +83,13 @@ Updated automatically every day from the live list. Last checked 2026-12-12.
 - [NVIDIA · Inception](https://aifreecredits.online/programs/nvidia-inception/) — Free cloud credits on request.
 - [OpenAI · VC partner program](https://aifreecredits.online/programs/openai-startups/) — Variable award (API credits).
 - [Replit · Startup program](https://aifreecredits.online/programs/replit-startup-program/) — Replit for Startups: Up to $25,000 in Replit credits (Select Partners); one year of Replit Pro free (broader….
-- [Sakana AI · launched the Sakana Startup Program. Antler portfolio…](https://aifreecredits.online/programs/sakana-ai-sakana-ai-launched-the-sakana-startup-program-antl/) — up to $1,500 in API credits (one-time).
 - [the bridge · Startup program](https://aifreecredits.online/programs/the-bridge-startup-program/) — 8 week residency including housing, workspace, and 3 meals a day. Claim by 2027-01-01.
 - [Together AI · Startup program](https://aifreecredits.online/programs/together-ai-startup-program/) — Up to $50,000 in platform credits.
 
 ## Student offers
 
 - [Canva · Education](https://aifreecredits.online/programs/canva-education/) — Education access (eligible classrooms).
+- [ElevenLabs · Student offer](https://aifreecredits.online/programs/elevenlabs-student-offer/) — 3 months free for students.
 - [GitHub · Copilot Student](https://aifreecredits.online/programs/copilot-student/) — Student access (verified students).
 - [Google Cloud · Teaching credits](https://aifreecredits.online/programs/gcp-classroom/) — Up to $50 (per student).
 - [Google · One AI student offer](https://aifreecredits.online/programs/google-one-student/) — 12 months (regional plan). Claim by 2026-12-31.
@@ -128,9 +127,10 @@ Updated automatically every day from the live list. Last checked 2026-12-12.
 - [AWS · Free account signup](https://aifreecredits.online/programs/aws-new/) — $100 (at signup).
 - [Baidu · Qianfan new-user quota](https://aifreecredits.online/programs/qianfan/) — 1M tokens (per selected model).
 - [Baseten · Sign-up credits](https://aifreecredits.online/programs/baseten-sign-credits/) — Up to $25,000 credits for Dedicated Deployments or Training.
+- [Databricks · Sign-up credits](https://aifreecredits.online/programs/databricks-sign-credits/) — Up to $400 in credits for four weeks, no card.
 - [Deepgram · Speech API trial](https://aifreecredits.online/programs/deepgram/) — $200 (one time).
-- [DigitalOcean · Run AI models and agents in production without…](https://aifreecredits.online/programs/digitalocean-new-deal-digitalocean-run-ai-models-and-agents-/) — $100 in credits (one-time).
 - [E2B · Hobby sandboxes](https://aifreecredits.online/programs/e2b/) — $100 (one time).
+- [Episode · Free plan](https://aifreecredits.online/programs/ishuverse0-free-ai-platform-for-marketers-free-plan-2-500-on/) — 2,500 credits (one-time).
 - [Google Cloud · Free Trial](https://aifreecredits.online/programs/gcp-new/) — $300 (new customers).
 - [Google · Sign-up credits](https://aifreecredits.online/programs/google-sign-credits/) — Gemini API credits with Google AI Pro $10/mo, Ultra 5x $40/mo, Ultra 20x $100/mo (monthly).
 - [Keyframe · Sign-up credits](https://aifreecredits.online/programs/keyframe-sign-credits/) — 10k free credits (creator program).
@@ -142,7 +142,6 @@ Updated automatically every day from the live list. Last checked 2026-12-12.
 - [ScaleDown · Sign-up credits](https://aifreecredits.online/programs/scaledown-sign-up-credits/) — unlimited usage for December.
 - [Simular Box · Sign-up credits](https://aifreecredits.online/programs/simular-box-sign-up-credits/) — 5,000 free credits, valid 90 days.
 - [Stability AI · Developer signup](https://aifreecredits.online/programs/stability/) — 25 credits (one time).
-- [Vercel · Sign-up credits](https://aifreecredits.online/programs/vercel-sign-up-credits/) — $200,000 in AI Gateway tokens + $100,000 in v0 credits.
 - [Viktor · Sign-up credits](https://aifreecredits.online/programs/viktor-sign-credits/) — $100 in credits to try free.
 - [xAI · Sign-up credits](https://aifreecredits.online/programs/xai-sign-credits/) — Grok Ultra free for accepted Grok for Builders (normally $200/mo) (monthly).
 - [You.com · Sign-up credits](https://aifreecredits.online/programs/you-com-sign-up-credits/) — $100 credits.
@@ -163,6 +162,7 @@ Updated automatically every day from the live list. Last checked 2026-12-12.
 - [ElevenLabs · Impact Program](https://aifreecredits.online/programs/eleven-impact/) — Sponsored access (voice technology).
 - [Hugging Face · Community GPU grants](https://aifreecredits.online/programs/hf-space-grants/) — GPU hardware (project grant).
 - [Modal · for Builders](https://aifreecredits.online/programs/modal-builders/) — $1,000–$5,000 (typical project grant).
+- [Vercel · Credits for new grads (dearCC)](https://aifreecredits.online/programs/vercel-sign-up-credits/) — AI Gateway and v0 credits (share of a $300K donation).
 - [xAI · Grok Build Ambassador Program](https://aifreecredits.online/programs/xai-grok-build-ambassador-program/) — Free credits and early access.
 
 ## Contributing
