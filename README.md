@@ -1,13 +1,13 @@
 # Awesome free AI credits
 
-Free AI credits, free tiers, startup programs, student offers and research grants: **144 offers from 106 companies**. Each links to its page on [aifreecredits.online](https://aifreecredits.online/) with what you get, the terms and the official link to claim it.
+Free AI credits, free tiers, startup programs, student offers and research grants: **145 offers from 107 companies**. Each links to its page on [aifreecredits.online](https://aifreecredits.online/) with what you get, the terms and the official link to claim it.
 
 Updated automatically every day from the live list. Last checked 2026-12-16.
 
 ## Contents
 
 - [Free tiers](#free-tiers) (50)
-- [Startup programs](#startup-programs) (26)
+- [Startup programs](#startup-programs) (27)
 - [Student offers](#student-offers) (7)
 - [Open source](#open-source) (5)
 - [Research grants](#research-grants) (6)
@@ -96,6 +96,7 @@ Updated automatically every day from the live list. Last checked 2026-12-16.
 - [Oracle + OpenAI (startups) · AI SMB Bundle](https://aifreecredits.online/programs/oracle-openai-startups-sign-credits/) — $12,000 a year in OCI credits (up to 3 years) (yearly).
 - [PostHog · for Startups](https://aifreecredits.online/programs/posthog-sign-credits/) — $50K in credits.
 - [Replit · Startup program](https://aifreecredits.online/programs/replit-startup-program/) — Replit for Startups: Up to $25,000 in Replit credits (Select Partners); one year of Replit Pro free (broader….
+- [Sentry · for Startups](https://aifreecredits.online/programs/sentry-startups/) — $5,000 in credits.
 - [the bridge · Startup program](https://aifreecredits.online/programs/the-bridge-startup-program/) — 8 week residency including housing, workspace, and 3 meals a day. Claim by 2027-01-01.
 - [Together AI · Startup program](https://aifreecredits.online/programs/together-ai-startup-program/) — Up to $50,000 in platform credits.
 
