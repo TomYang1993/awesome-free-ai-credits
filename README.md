@@ -1,8 +1,8 @@
 # Awesome free AI credits
 
-Free AI credits, free tiers, startup programs, student offers and research grants: **145 offers from 107 companies**. Each links to its page on [aifreecredits.online](https://aifreecredits.online/) with what you get, the terms and the official link to claim it.
+Free AI credits, free tiers, startup programs, student offers and research grants: **144 offers from 107 companies**. Each links to its page on [aifreecredits.online](https://aifreecredits.online/) with what you get, the terms and the official link to claim it.
 
-Updated automatically every day from the live list. Last checked 2026-12-19.
+Updated automatically every day from the live list. Last checked 2026-12-20.
 
 ## Contents
 
@@ -13,7 +13,7 @@ Updated automatically every day from the live list. Last checked 2026-12-19.
 - [Research grants](#research-grants) (6)
 - [Earn credits](#earn-credits) (4)
 - [Welcome credits](#welcome-credits) (29)
-- [Limited drops](#limited-drops) (8)
+- [Limited drops](#limited-drops) (7)
 - [Community grants](#community-grants) (7)
 - [Forgotten perks](#forgotten-perks) (2)
 
@@ -172,7 +172,6 @@ Updated automatically every day from the live list. Last checked 2026-12-19.
 - [Fireworks AI · Limited drop](https://aifreecredits.online/programs/fireworks-ai-limited-drop/) — $100,000 Buildathon prize pool, build Dec 14-20, free to enter. Claim by 2026-12-20.
 - [Manto · Limited drop](https://aifreecredits.online/programs/manto-limited-drop/) — $50 in free credits for the first 25 users to connect (Seedance API).
 - [Nebius · AI Builder Program](https://aifreecredits.online/programs/nebius-ai-builder-program/) — $25 GPU credits.
-- [OpenAI · Hackathon API credits](https://aifreecredits.online/programs/openai-hackathon-api-credits/) — $100 API credits per participant. Claim by 2026-12-19.
 - [OpenUI · Limited drop](https://aifreecredits.online/programs/openui-limited-drop/) — $100 in OpenUI Cloud credits.
 - [ScaleDown · Unlimited free usage for December](https://aifreecredits.online/programs/scaledown-sign-up-credits/) — Unlimited free usage. Claim by 2026-12-31.
 - [Subquadratic Savant · Limited drop](https://aifreecredits.online/programs/subquadratic-savant-limited-drop/) — free trial extended for a few more days across API, opencode, Vercel and Command Code.
