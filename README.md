@@ -1,8 +1,8 @@
 # Awesome free AI credits
 
-Free AI credits, free tiers, startup programs, student offers and research grants: **144 offers from 107 companies**. Each links to its page on [aifreecredits.online](https://aifreecredits.online/) with what you get, the terms and the official link to claim it.
+Free AI credits, free tiers, startup programs, student offers and research grants: **142 offers from 105 companies**. Each links to its page on [aifreecredits.online](https://aifreecredits.online/) with what you get, the terms and the official link to claim it.
 
-Updated automatically every day from the live list. Last checked 2026-12-20.
+Updated automatically every day from the live list. Last checked 2026-12-21.
 
 ## Contents
 
@@ -12,8 +12,8 @@ Updated automatically every day from the live list. Last checked 2026-12-20.
 - [Open source](#open-source) (5)
 - [Research grants](#research-grants) (6)
 - [Earn credits](#earn-credits) (4)
-- [Welcome credits](#welcome-credits) (29)
-- [Limited drops](#limited-drops) (7)
+- [Welcome credits](#welcome-credits) (28)
+- [Limited drops](#limited-drops) (6)
 - [Community grants](#community-grants) (7)
 - [Forgotten perks](#forgotten-perks) (2)
 
@@ -149,7 +149,6 @@ Updated automatically every day from the live list. Last checked 2026-12-20.
 - [E2B · Hobby sandboxes](https://aifreecredits.online/programs/e2b/) — $100 (one time).
 - [Episode · Free plan](https://aifreecredits.online/programs/ishuverse0-free-ai-platform-for-marketers-free-plan-2-500-on/) — 2,500 credits (one-time).
 - [Exa · Search API Starter](https://aifreecredits.online/programs/exa-search-api-starter/) — $100 in API credits for students.
-- [Fireworks Nexus · Limited drop](https://aifreecredits.online/programs/fireworks-nexus-limited-drop/) — $40 in credits if you already have a Nexus account (or 7 days Nexus Pro free) for registering for the…. Claim by 2026-12-20.
 - [Google (Coursera) · Google AI Pro Trial](https://aifreecredits.online/programs/google-coursera-ai-pro-trial/) — 3-month no-cost trial (monthly).
 - [Google Cloud · Free Trial](https://aifreecredits.online/programs/gcp-new/) — $300 (new customers).
 - [KreatorAI · Sign-up credits](https://aifreecredits.online/programs/kreatorai-sign-up-credits/) — 100 free credits, no card.
@@ -169,7 +168,6 @@ Updated automatically every day from the live list. Last checked 2026-12-20.
 ## Limited drops
 
 - [AgentRun · Launch partner credits](https://aifreecredits.online/programs/agentrun/) — $1,000 (partner bundle).
-- [Fireworks AI · Limited drop](https://aifreecredits.online/programs/fireworks-ai-limited-drop/) — $100,000 Buildathon prize pool, build Dec 14-20, free to enter. Claim by 2026-12-20.
 - [Manto · Limited drop](https://aifreecredits.online/programs/manto-limited-drop/) — $50 in free credits for the first 25 users to connect (Seedance API).
 - [Nebius · AI Builder Program](https://aifreecredits.online/programs/nebius-ai-builder-program/) — $25 GPU credits.
 - [OpenUI · Limited drop](https://aifreecredits.online/programs/openui-limited-drop/) — $100 in OpenUI Cloud credits.
