@@ -2,7 +2,7 @@
 
 Free AI credits, free tiers, startup programs, student offers and research grants: **142 offers from 105 companies**. Each links to its page on [aifreecredits.online](https://aifreecredits.online/) with what you get, the terms and the official link to claim it.
 
-Updated automatically every day from the live list. Last checked 2026-12-21.
+Updated automatically every day from the live list. Last checked 2026-12-22.
 
 ## Contents
 
