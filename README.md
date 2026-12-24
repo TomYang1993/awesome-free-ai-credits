@@ -1,19 +1,19 @@
 # Awesome free AI credits
 
-Free AI credits, free tiers, startup programs, student offers and research grants: **142 offers from 105 companies**. Each links to its page on [aifreecredits.online](https://aifreecredits.online/) with what you get, the terms and the official link to claim it.
+Free AI credits, free tiers, startup programs, student offers and research grants: **145 offers from 108 companies**. Each links to its page on [aifreecredits.online](https://aifreecredits.online/) with what you get, the terms and the official link to claim it.
 
-Updated automatically every day from the live list. Last checked 2026-12-23.
+Updated automatically every day from the live list. Last checked 2026-12-24.
 
 ## Contents
 
-- [Free tiers](#free-tiers) (50)
+- [Free tiers](#free-tiers) (51)
 - [Startup programs](#startup-programs) (27)
 - [Student offers](#student-offers) (7)
 - [Open source](#open-source) (5)
 - [Research grants](#research-grants) (6)
 - [Earn credits](#earn-credits) (4)
-- [Welcome credits](#welcome-credits) (28)
-- [Limited drops](#limited-drops) (6)
+- [Welcome credits](#welcome-credits) (29)
+- [Limited drops](#limited-drops) (7)
 - [Community grants](#community-grants) (7)
 - [Forgotten perks](#forgotten-perks) (2)
 
@@ -44,6 +44,7 @@ Updated automatically every day from the live list. Last checked 2026-12-23.
 - [Huawei DevEco Code · Free plan](https://aifreecredits.online/programs/huawei-deveco-code-free-plan/) — Up to 500M tokens/day, DeepSeek V4.1 Flash and GLM 5.3 (daily).
 - [iappstores Signals · Free plan](https://aifreecredits.online/programs/iappstores-signals-free-plan/) — Free plan: 1,000 credits a month (monthly).
 - [InstaBox · Free cloud sandbox](https://aifreecredits.online/programs/instabox/) — 1 machine (4 vCPU / 8 GiB) (ongoing).
+- [Kaggle · Free plan](https://aifreecredits.online/programs/kaggle-free-plan/) — 30 hours of dual T4s per week, up to 12 hours per session (weekly).
 - [Kiro · Free plan](https://aifreecredits.online/programs/kiro-50-free-credits-every-month-from-aws-kiro-is-their-agen/) — 50 credits (monthly).
 - [Krea · Free creative compute](https://aifreecredits.online/programs/krea/) — 100 units (daily).
 - [Leonardo.Ai · Free image generation](https://aifreecredits.online/programs/leo/) — 150 Fast Tokens (daily).
@@ -144,6 +145,7 @@ Updated automatically every day from the live list. Last checked 2026-12-23.
 - [AWS · Free account signup](https://aifreecredits.online/programs/aws-new/) — $100 (at signup).
 - [Baidu · Qianfan new-user quota](https://aifreecredits.online/programs/qianfan/) — 1M tokens (per selected model).
 - [Bead · Sign-up credits](https://aifreecredits.online/programs/bead-sign-credits/) — $100 worth of free sandbox credits.
+- [Burrak AI · Sign-up credits](https://aifreecredits.online/programs/burrak-ai-sign-credits/) — 1,000 free credits for new accounts, up from 100.
 - [Databricks · Sign-up credits](https://aifreecredits.online/programs/databricks-sign-credits/) — Up to $400 in credits for four weeks, no card.
 - [Deepgram · Speech API trial](https://aifreecredits.online/programs/deepgram/) — $200 (one time).
 - [E2B · Hobby sandboxes](https://aifreecredits.online/programs/e2b/) — $100 (one time).
@@ -168,6 +170,7 @@ Updated automatically every day from the live list. Last checked 2026-12-23.
 ## Limited drops
 
 - [AgentRun · Launch partner credits](https://aifreecredits.online/programs/agentrun/) — $1,000 (partner bundle).
+- [Freepi · Limited drop](https://aifreecredits.online/programs/freepi-limited-drop/) — DeepSeek V4.1 Flash unlimited free (limited time), no card.
 - [Manto · Limited drop](https://aifreecredits.online/programs/manto-limited-drop/) — $50 in free credits for the first 25 users to connect (Seedance API).
 - [Nebius · AI Builder Program](https://aifreecredits.online/programs/nebius-ai-builder-program/) — $25 GPU credits.
 - [OpenUI · Limited drop](https://aifreecredits.online/programs/openui-limited-drop/) — $100 in OpenUI Cloud credits.
