@@ -1,8 +1,8 @@
 # Awesome free AI credits
 
-Free AI credits, free tiers, startup programs, student offers and research grants: **152 offers from 116 companies**. Each links to its page on [aifreecredits.online](https://aifreecredits.online/) with what you get, the terms and the official link to claim it.
+Free AI credits, free tiers, startup programs, student offers and research grants: **153 offers from 117 companies**. Each links to its page on [aifreecredits.online](https://aifreecredits.online/) with what you get, the terms and the official link to claim it.
 
-Updated automatically every day from the live list. Last checked 2026-12-25.
+Updated automatically every day from the live list. Last checked 2026-12-26.
 
 ## Contents
 
@@ -14,7 +14,7 @@ Updated automatically every day from the live list. Last checked 2026-12-25.
 - [Earn credits](#earn-credits) (4)
 - [Welcome credits](#welcome-credits) (32)
 - [Limited drops](#limited-drops) (8)
-- [Community grants](#community-grants) (7)
+- [Community grants](#community-grants) (8)
 - [Forgotten perks](#forgotten-perks) (2)
 
 ## Free tiers
@@ -191,6 +191,7 @@ Updated automatically every day from the live list. Last checked 2026-12-25.
 - [Grok Build (SpaceXSI) · Ambassador program](https://aifreecredits.online/programs/xai-grok-build-ambassador-program/) — Free credits and meetup funding.
 - [Hugging Face · Community GPU grants](https://aifreecredits.online/programs/hf-space-grants/) — GPU hardware (project grant).
 - [Modal · for Builders](https://aifreecredits.online/programs/modal-builders/) — $1,000–$5,000 (typical project grant).
+- [OpenHands · Free OpenHands Credits](https://aifreecredits.online/programs/openhands-free-credits/) — $100.
 - [Vercel · Credits for new grads (dearCC)](https://aifreecredits.online/programs/vercel-sign-up-credits/) — AI Gateway and v0 credits (share of a $300K donation).
 - [xAI · Grok for Builders](https://aifreecredits.online/programs/xai-sign-credits/) — Free Grok Ultra subscription.
 
