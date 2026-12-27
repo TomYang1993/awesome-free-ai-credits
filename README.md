@@ -1,19 +1,19 @@
 # Awesome free AI credits
 
-Free AI credits, free tiers, startup programs, student offers and research grants: **153 offers from 117 companies**. Each links to its page on [aifreecredits.online](https://aifreecredits.online/) with what you get, the terms and the official link to claim it.
+Free AI credits, free tiers, startup programs, student offers and research grants: **158 offers from 121 companies**. Each links to its page on [aifreecredits.online](https://aifreecredits.online/) with what you get, the terms and the official link to claim it.
 
-Updated automatically every day from the live list. Last checked 2026-12-26.
+Updated automatically every day from the live list. Last checked 2026-12-27.
 
 ## Contents
 
 - [Free tiers](#free-tiers) (52)
-- [Startup programs](#startup-programs) (28)
+- [Startup programs](#startup-programs) (31)
 - [Student offers](#student-offers) (8)
 - [Open source](#open-source) (5)
 - [Research grants](#research-grants) (6)
 - [Earn credits](#earn-credits) (4)
-- [Welcome credits](#welcome-credits) (32)
-- [Limited drops](#limited-drops) (8)
+- [Welcome credits](#welcome-credits) (33)
+- [Limited drops](#limited-drops) (9)
 - [Community grants](#community-grants) (8)
 - [Forgotten perks](#forgotten-perks) (2)
 
@@ -98,8 +98,11 @@ Updated automatically every day from the live list. Last checked 2026-12-26.
 - [OpenAI · VC partner program](https://aifreecredits.online/programs/openai-startups/) — Variable award (API credits).
 - [Oracle + OpenAI (startups) · AI SMB Bundle](https://aifreecredits.online/programs/oracle-openai-startups-sign-credits/) — $12,000 a year in OCI credits (up to 3 years) (yearly).
 - [PostHog · for Startups](https://aifreecredits.online/programs/posthog-sign-credits/) — $50K in credits.
+- [Qbrin · Startup program](https://aifreecredits.online/programs/qbrin-startup-program/) — free compute.
+- [Render · Startup program](https://aifreecredits.online/programs/render-startup-program/) — Render Startup Program: $500 to $100,000 in Render credits depending on tier.
 - [Replit · Startup program](https://aifreecredits.online/programs/replit-startup-program/) — Replit for Startups: Up to $25,000 in Replit credits (Select Partners); one year of Replit Pro free (broader….
 - [Sentry · for Startups](https://aifreecredits.online/programs/sentry-startups/) — $5,000 in credits.
+- [Stripe Atlas · Sign-up credits](https://aifreecredits.online/programs/stripe-atlas-sign-credits/) — $2,500 in Stripe product credits plus partner benefits for eligible companies.
 - [the bridge · Startup program](https://aifreecredits.online/programs/the-bridge-startup-program/) — 8 week residency including housing, workspace, and 3 meals a day. Claim by 2027-01-01.
 - [Together AI · Startup program](https://aifreecredits.online/programs/together-ai-startup-program/) — Up to $50,000 in platform credits.
 
@@ -152,6 +155,7 @@ Updated automatically every day from the live list. Last checked 2026-12-26.
 - [Burrak AI · Sign-up credits](https://aifreecredits.online/programs/burrak-ai-sign-credits/) — 1,000 free credits for new accounts, up from 100.
 - [Databricks · Sign-up credits](https://aifreecredits.online/programs/databricks-sign-credits/) — Up to $400 in credits for four weeks, no card.
 - [Deepgram · Speech API trial](https://aifreecredits.online/programs/deepgram/) — $200 (one time).
+- [Devin · Sign-up credits](https://aifreecredits.online/programs/devin-sign-credits/) — $200 cloud credits. Claim by 2027-01-03.
 - [Docker · Sign-up credits](https://aifreecredits.online/programs/docker-sign-credits/) — $250 in free compute credits on the Docker Agentic Platform; covers Small, Medium, Large and XL sandbox….
 - [E2B · Hobby sandboxes](https://aifreecredits.online/programs/e2b/) — $100 (one time).
 - [Episode · Free plan](https://aifreecredits.online/programs/ishuverse0-free-ai-platform-for-marketers-free-plan-2-500-on/) — 2,500 credits (one-time).
@@ -176,6 +180,7 @@ Updated automatically every day from the live list. Last checked 2026-12-26.
 ## Limited drops
 
 - [AgentRun · Launch partner credits](https://aifreecredits.online/programs/agentrun/) — $1,000 (partner bundle).
+- [Cognizant · The Open Agentic Web Challenge](https://aifreecredits.online/programs/cognizant-open-agentic-web-challenge/) — $5,000 for 1st, $3,000 for 2nd, $2,000 for 3rd plus Mozilla Otari credits. Claim by 2027-01-11.
 - [Freepi · Limited drop](https://aifreecredits.online/programs/freepi-limited-drop/) — DeepSeek V4.1 Flash unlimited free (limited time), no card.
 - [Manto · Limited drop](https://aifreecredits.online/programs/manto-limited-drop/) — $50 in free credits for the first 25 users to connect (Seedance API).
 - [Nebius · AI Builder Program](https://aifreecredits.online/programs/nebius-ai-builder-program/) — $25 GPU credits.
