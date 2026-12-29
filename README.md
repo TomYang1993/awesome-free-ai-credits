@@ -1,18 +1,18 @@
 # Awesome free AI credits
 
-Free AI credits, free tiers, startup programs, student offers and research grants: **158 offers from 121 companies**. Each links to its page on [aifreecredits.online](https://aifreecredits.online/) with what you get, the terms and the official link to claim it.
+Free AI credits, free tiers, startup programs, student offers and research grants: **162 offers from 125 companies**. Each links to its page on [aifreecredits.online](https://aifreecredits.online/) with what you get, the terms and the official link to claim it.
 
-Updated automatically every day from the live list. Last checked 2026-12-27.
+Updated automatically every day from the live list. Last checked 2026-12-28.
 
 ## Contents
 
-- [Free tiers](#free-tiers) (52)
-- [Startup programs](#startup-programs) (31)
+- [Free tiers](#free-tiers) (54)
+- [Startup programs](#startup-programs) (32)
 - [Student offers](#student-offers) (8)
 - [Open source](#open-source) (5)
 - [Research grants](#research-grants) (6)
 - [Earn credits](#earn-credits) (4)
-- [Welcome credits](#welcome-credits) (33)
+- [Welcome credits](#welcome-credits) (34)
 - [Limited drops](#limited-drops) (9)
 - [Community grants](#community-grants) (8)
 - [Forgotten perks](#forgotten-perks) (2)
@@ -70,6 +70,8 @@ Updated automatically every day from the live list. Last checked 2026-12-27.
 - [Simafri · Free plan](https://aifreecredits.online/programs/simafri-free-plan/) — Free VPS forever: 0.5 vCPU, 512MB RAM, 5GB NVMe, root + Docker, no card.
 - [Suno · Basic plan](https://aifreecredits.online/programs/suno/) — 50 credits (daily).
 - [Tavily · Researcher API](https://aifreecredits.online/programs/tavily/) — 1,000 credits (monthly).
+- [treg\_ai · Treg API](https://aifreecredits.online/programs/treg-ai-api/) — 10k calls per month, no credit card needed, no hidden cost (monthly).
+- [Viggle · Free](https://aifreecredits.online/programs/viggle-free/) — $0 daily credits for AI character swaps, 1 generation at a time, assets delete after 7 days, personal use….
 - [ZSky AI · Free plan](https://aifreecredits.online/programs/unnamed-ai-image-video-generator-free-plan/) — Unlimited images and 1080p video.
 
 ## Startup programs
@@ -89,6 +91,7 @@ Updated automatically every day from the live list. Last checked 2026-12-27.
 - [Firecrawl · for Startups](https://aifreecredits.online/programs/firecrawl-firecrawl-for-startups/) — up to $30,000 credits.
 - [GitHub · Startup program](https://aifreecredits.online/programs/github-startup-program/) — Up to $10,000 in GitHub credits.
 - [Google Cloud · AI startup program](https://aifreecredits.online/programs/google-startups/) — Up to $350,000 (cloud credits).
+- [Grok · for Startups](https://aifreecredits.online/programs/grok-startups/) — Grok for Startups: credits across Grok, Grok Build, Grok Bot and API; external-funding requirement….
 - [HeyGen ambassador · Program](https://aifreecredits.online/programs/heygen-ambassador-program/) — 5,000 Generative Credits.
 - [Kimi ambassadors · Kimi Ambassador Program](https://aifreecredits.online/programs/kimi-ambassadors-ambassador-program/) — Amount not stated.
 - [Microsoft Imagine Cup · startup competition](https://aifreecredits.online/programs/microsoft-imagine-cup-startup/) — Champion: $250K cash + $1M Azure startup credits; 2nd: $50K cash + $350K credits; 3rd: $25K cash + $350K…. Claim by 2027-02-28.
@@ -174,6 +177,7 @@ Updated automatically every day from the live list. Last checked 2026-12-27.
 - [Stability AI · Developer signup](https://aifreecredits.online/programs/stability/) — 25 credits (one time).
 - [Steel · Launch plan](https://aifreecredits.online/programs/steel-launch-plan/) — $30 of credits.
 - [Viktor · Sign-up credits](https://aifreecredits.online/programs/viktor-sign-credits/) — $100 in credits to try free.
+- [Voyage AI · 200M tokens per model](https://aifreecredits.online/programs/voyage-ai-200m-tokens-per-model/) — 200M tokens per model for 5 models (1B+ total tokens) for embeddings and rerankers, no card required.
 - [You.com · Sign-up credits](https://aifreecredits.online/programs/you-com-sign-up-credits/) — $100 credits.
 - [Zillion · Sign-up credits](https://aifreecredits.online/programs/zillion-sign-credits/) — $50 free credits.
 
