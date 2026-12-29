@@ -1,12 +1,12 @@
 # Awesome free AI credits
 
-Free AI credits, free tiers, startup programs, student offers and research grants: **162 offers from 125 companies**. Each links to its page on [aifreecredits.online](https://aifreecredits.online/) with what you get, the terms and the official link to claim it.
+Free AI credits, free tiers, startup programs, student offers and research grants: **163 offers from 126 companies**. Each links to its page on [aifreecredits.online](https://aifreecredits.online/) with what you get, the terms and the official link to claim it.
 
-Updated automatically every day from the live list. Last checked 2026-12-28.
+Updated automatically every day from the live list. Last checked 2026-12-29.
 
 ## Contents
 
-- [Free tiers](#free-tiers) (54)
+- [Free tiers](#free-tiers) (55)
 - [Startup programs](#startup-programs) (32)
 - [Student offers](#student-offers) (8)
 - [Open source](#open-source) (5)
@@ -54,6 +54,7 @@ Updated automatically every day from the live list. Last checked 2026-12-28.
 - [Luma AI · Dream Machine Free](https://aifreecredits.online/programs/luma/) — Limited generation (plan allowance).
 - [Mistral AI · Vibe & Studio Free](https://aifreecredits.online/programs/mistral/) — Limited usage (monthly).
 - [Modal · Starter compute](https://aifreecredits.online/programs/modal/) — $30 (monthly).
+- [Neon · Free Tier](https://aifreecredits.online/programs/neon-free-tier/) — 100 free databases forever, 1 GB storage, 100 compute hours/month, 5 GB egress, and 10 branches per project,… (monthly).
 - [NextBunny · Free tier](https://aifreecredits.online/programs/nextbunny-free-tier/) — 1,000 credits/month.
 - [NVIDIA · Hosted NIM APIs](https://aifreecredits.online/programs/nvidia/) — Developer access (evaluation).
 - [OpenAI · ChatGPT Free](https://aifreecredits.online/programs/chatgpt/) — Limited usage (plan allowance).
